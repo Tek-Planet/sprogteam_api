@@ -1,0 +1,139 @@
+   UPDATE  BookingModel
+   SET InterpreterID = 'f76d1f83-d926-4c48-b9a5-d3dd2d47cae2'
+   WHERE BookingID = 5164
+
+   DROP TABLE NAME
+
+   SELECT * FROM BookingModel WHERE BookingID = 5164
+
+   SELECT * FROM RejectedInterpreterModel WHERE BookingID = 5164
+
+   GiGPackages
+   GiGs
+   Document
+   Availability
+   FeedBack
+   Tokens
+   location
+   
+   Payout
+
+   CREATE TABLE GiGPackages (
+    PID int IDENTITY (1,1) NOT NULL,
+    GID int,
+    name varchar(255),
+    description text,
+    PPPrice int,
+    PVPrice int,
+    PAPrice int,
+    PWPrice int,
+    delivery int,
+    duration varchar(50),
+    type varchar(50)
+)
+
+
+   CREATE TABLE GiGs (
+    ID int IDENTITY (1,1) NOT NULL,
+    title varchar(250),
+    languageID int,
+    toLanguageID int,
+    description text,
+    faq text,
+    imgOne varchar(250),
+    imgTwo varchar(250),
+    imgThree varchar(250),
+    status varchar(50),
+    userId varchar(250),
+    checkPhone bit,
+    checkVideo bit,
+    checkAttendance bit,
+    checkWritten bit
+)
+
+   CREATE TABLE Document (
+    DID int IDENTITY (1,1) NOT NULL,
+    url varchar(255),
+    docType varchar(50),
+    status varchar(50),
+    documentID varchar(255),
+    userId varchar(255)
+
+)
+
+
+   CREATE TABLE Payout (
+    PID int IDENTITY (1,1) NOT NULL,
+    payoutbBatchId varchar(255),
+    paymentId varchar(50),
+    status varchar(50),
+    userId varchar(255),
+    amount varchar(255),
+    createdAt varchar(255)
+)
+
+
+   CREATE TABLE Availability (
+    AID int IDENTITY (1,1) NOT NULL,
+    Day varchar(255),
+    BookingId varchar(255)
+)
+
+   CREATE TABLE FeedBack (
+    ID int IDENTITY (1,1) NOT NULL,
+    Title varchar(255),
+    Body text,
+    BookingId int,
+    CreatedAt varchar(255)
+)
+
+   CREATE TABLE Tokens (
+    ID int IDENTITY (1,1) NOT NULL,
+    token varchar(255),
+    userId varchar(255)
+)
+
+created table location
+
+Added CanBook and PaymentId to usertable
+
+Added Mastering to UserLanguage
+
+Added []
+
+ALTER TABLE [dbo].[RequestModel] ADD
+[Country] [nvarchar](250) NULL
+
+  
+   ALTER TABLE[dbo].[BookingModel] DROP COLUMN File;
+
+   Hi, How are you doing ?
+
+
+   What is the update?
+
+
+   Added Country to BookingModel
+
+
+Also we need to create table AuthorisedCustomers on the live db 
+This are the attributes 
+   CREATE TABLE AuthorisedCustomers (
+    ID int IDENTITY (1,1) NOT NULL,
+    userId varchar(255)
+)
+
+# added toLanguage to gig.
+
+ALTER TABLE [dbo].[GiGs] ADD
+[toLanguageID] [int] NULL
+
+
+
+
+npx sequelize-cli model:generate --name Service --attributes ServiceID:integer,ServiceName:string,ServiceNameDK:string,ServiceNameFra:string,OnWeb:boolean,ServiceNameGer:string,ServiceNameSpa:string,ServiceNameAra:string
+ 
+conplete this sequelize cli model creating based on the above object attribute
+
+
+

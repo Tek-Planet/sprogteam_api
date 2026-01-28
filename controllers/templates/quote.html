@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html
+ lang="dk"
+ xmlns="http://www.w3.org/1999/xhtml"
+ xmlns:v="urn:schemas-microsoft-com:vml"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+ <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="x-apple-disable-message-reformatting" />
+  <title>Email</title>
+  <style>
+   /* Reset styles */
+   body {
+    margin: 0 auto !important;
+    padding: 0 !important;
+    height: 100% !important;
+    width: 100% !important;
+    background: #f1f1f1;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.4);
+   }
+
+   * {
+    -ms-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+   }
+
+   table,
+   td {
+    mso-table-lspace: 0pt !important;
+    mso-table-rspace: 0pt !important;
+   }
+
+   img {
+    -ms-interpolation-mode: bicubic;
+   }
+
+   a {
+    text-decoration: none;
+    color: #115895;
+   }
+
+   /* Container styles */
+   .email-container {
+    margin: 0 auto;
+   }
+
+   /* Header styles */
+   .logo img {
+    width: 80px;
+    max-width: 600px;
+    height: auto;
+    margin: auto;
+    display: block;
+    border-radius: 10px;
+   }
+
+   /* Body styles */
+   h1,
+   h2,
+   h3,
+   h4,
+   h5,
+   h6 {
+    font-family: 'Work Sans', sans-serif;
+    color: #000000;
+    margin-top: 0;
+    font-weight: 400;
+   }
+
+   /* Footer styles */
+   /* .footer {
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    color: rgba(0, 0, 0, 0.5);
+   } */
+
+   .footer .heading {
+    color: #000;
+    font-size: 20px;
+   }
+  </style>
+ </head>
+
+ <body
+  width="100%"
+  style="
+   margin: 0;
+   padding: 0 !important;
+   mso-line-height-rule: exactly;
+   background-color: #f1f1f1;
+  "
+ >
+  <div
+   style="
+    display: none;
+    font-size: 1px;
+    max-height: 0px;
+    max-width: 0px;
+    opacity: 0;
+    overflow: hidden;
+    mso-hide: all;
+    font-family: sans-serif;
+   "
+  >
+   &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+  </div>
+  <div class="email-container">
+   <!-- Header -->
+   <table
+    role="presentation"
+    cellspacing="0"
+    cellpadding="0"
+    border="0"
+    width="100%"
+    style="margin: auto; background: #ffffff"
+   >
+    <tr>
+     <td valign="top" style="padding: 1em 2.5em 0 2.5em; background: #ffffff">
+      <table
+       role="presentation"
+       border="0"
+       cellpadding="0"
+       cellspacing="0"
+       width="100%"
+      >
+       <tr>
+        <td class="logo" style="text-align: right">
+         <img
+          src="https://ci3.googleusercontent.com/meips/ADKq_NYNBF1_fzLHnsoiNf0JiF6wnoyaSZtISoB1Q8btCH4TMGl-uy-E2G5YjtVI-O7omtwD6VgAMvlinJiXDrRwbnnwuh0E5hU=s0-d-e1-ft#https://app.sprogteam.dk/assets/images/logo.jpeg"
+          alt=""
+         />
+        </td>
+       </tr>
+      </table>
+     </td>
+    </tr>
+    <!-- Email Title -->
+    <tr>
+     <td valign="top" style="background: #ffffff">
+      <table
+       role="presentation"
+       border="0"
+       cellpadding="0"
+       cellspacing="0"
+       width="100%"
+      >
+       <tr>
+        <td style="text-align: center; padding-bottom: 0px">
+         <h1 style="font-size: 32px; font-weight: 700; text-decoration: none">
+          Quote Request
+         </h1>
+        </td>
+       </tr>
+      </table>
+     </td>
+    </tr>
+   </table>
+
+   <!-- Body Section -->
+   <table
+    role="presentation"
+    border="0"
+    cellpadding="0"
+    cellspacing="0"
+    width="100%"
+    style="background: #ffffff"
+   >
+    <tr>
+     <td valign="middle" style="border-top: 2px solid black; padding: 1.5em">
+      <h3 style="padding-bottom: 0">Hi <%= body.name %></h3>
+      <h3 style="padding-bottom: 0">
+       I hope this email finds you well. I am writing to request your assistance
+       with a translation and to obtain a quote for your services. In order to
+       provide an accurate quote, we kindly request that you consider the
+       following information:
+      </h3>
+      <h3 style="padding-bottom: 0">
+       <span style="font-weight: 700"> Title: </span><%= body.Title %>
+      </h3>
+      <h3 style="padding-bottom: 0">
+       <span style="font-weight: 700"> Service Needed: </span><%= body.service
+       %>
+      </h3>
+      <h3 style="padding-bottom: 0">
+       <span style="font-weight: 700"> Task Needed: </span><%= body.taskName %>
+      </h3>
+      <h3 style="padding-bottom: 0">
+       <span style="font-weight: 700"> From Language: </span><%=
+       body.fromLanguageName %>
+      </h3>
+
+      <h3 style="padding-bottom: 0">
+       <span style="font-weight: 700"> To Language: </span><%=
+       body.toLanguageName %>
+      </h3>
+      <h3 style="padding-bottom: 0">
+       <span style="font-weight: 700"> Order Placed: </span><%= body.createdAt
+       %>
+      </h3>
+      <h3 style="padding-bottom: 0">
+       <span style="font-weight: 700"> Deadline Date: </span><%= body.deadlineAt
+       %>
+      </h3>
+      <h3 style="padding-bottom: 0">
+       <span style="font-weight: 700"> Requested Cost: </span>
+       <%= body.currency %> <%= body.EstimatedBudget %>
+      </h3>
+      <h3 style="padding-bottom: 0">
+       <span style="font-weight: 700"> Description: </span>
+       <%= body.Descriptions %>
+      </h3>
+
+      <h3 style="padding-bottom: 0">Thank you,</h3>
+      <h3 style="padding-bottom: 0">The Sprogteam</h3>
+     </td>
+    </tr>
+   </table>
+
+   <!-- Footer Section -->
+   <table
+    align="center"
+    role="presentation"
+    cellspacing="0"
+    cellpadding="0"
+    border="0"
+    width="100%"
+    style="margin: auto; background: #ffffff"
+   >
+    <tr>
+     <td
+      style="
+       border-top: 2px solid black;
+       border-bottom: 2px solid black;
+       color: rgba(0, 0, 0, 0.5);
+      "
+      class="footer"
+     >
+      <table
+       role="presentation"
+       cellspacing="0"
+       cellpadding="0"
+       border="0"
+       width="100%"
+       style="margin: 1.5em 0 1.5em 0"
+      >
+       <tr>
+        <td style="text-align: center">
+         <h3 style="color: #000; font-size: 20px">Kontakt Info</h3>
+         <p>
+          <a
+           style="color: #115895; font-size: 14px; text-decoration: underline"
+           href="mailto:info@sprogteam.dk"
+           >info@sprogteam.dk</a
+          >
+         </p>
+         <p>tlf: 29 82 54 21</p>
+         <p>
+          <a
+           style="color: #115895; font-size: 14px"
+           href="http://www.sprogteam.dk/"
+           >http://www.sprogteam.dk/</a
+          >
+         </p>
+         <p>Denne email kan ikke besvares</p>
+        </td>
+       </tr>
+      </table>
+     </td>
+    </tr>
+   </table>
+  </div>
+ </body>
+</html>
